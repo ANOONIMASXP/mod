@@ -1,0 +1,5 @@
+ads.example.com
+cdn.example.net
+example.org
+tracker.test
+wild.example.net

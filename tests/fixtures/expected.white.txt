@@ -1,0 +1,5 @@
+allow.wild.example.net
+api.tracker.test
+keep.example.org
+sub.ads.example.com
+x.cdn.example.net

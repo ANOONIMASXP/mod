@@ -1,0 +1,3 @@
+||ok.example.com^
+not-a-rule
+@@||bad_domain^
